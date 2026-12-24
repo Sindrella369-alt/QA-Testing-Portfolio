@@ -2,6 +2,7 @@
 
 ## Project Overview
 This project demonstrates API testing using Postman and JSONPlaceholder.
+
 ## Tools & Technologies Used
 
 - **Postman:** For API testing.
