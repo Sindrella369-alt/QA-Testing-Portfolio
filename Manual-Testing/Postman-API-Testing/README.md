@@ -2,17 +2,17 @@
 
 ## Project Overview
 This project demonstrates API testing using Postman and JSONPlaceholder.
-## Tools Used
-- Postman
-- GitHub
-- JSONPlaceholder API
+## Tools & Technologies Used
 
-## HTTP Methods Tested
-- **GET:** Retrieve data
-- **POST:** Create data
-- **PUT:** Update data
-- **DELETE:** Remove data
+- **Postman:** For API testing.
+- **GitHub:** For project storage and version control.
+- **JSON:** For API request and response data.
 
+## HTTP Methods
+- GET – Retrieve data
+- POST – Create data
+- PUT – Update data
+- DELETE – Delete data
 ## Test Results
 - GET Request: 200 OK
 - POST Request: Successfully tested
