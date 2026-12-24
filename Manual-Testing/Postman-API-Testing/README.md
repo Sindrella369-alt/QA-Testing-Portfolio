@@ -15,6 +15,11 @@ JSONPlaceholder
 2. POST – Create data
 3. PUT – Update data
 4. DELETE – Delete data
+5. - Project Overview
+6- Tools Used (Postman, GitHub)
+7- - Test Results
+8- Screenshots
+9- Learning Outcomes
 
 ## Project Objective
 To understand HTTP methods and practise sending API requests and checking server responses.
