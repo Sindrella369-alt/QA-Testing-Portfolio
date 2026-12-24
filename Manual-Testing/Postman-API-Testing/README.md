@@ -1,28 +1,32 @@
 # Postman API Testing Project
 
 ## Project Overview
-This project demonstrates API testing using Postman.
+This project demonstrates API testing using Postman and JSONPlaceholder.
 
 ## Tools Used
 - Postman
 - GitHub
-
-## API Used
-JSONPlaceholder
+- JSONPlaceholder API
 
 ## HTTP Methods Tested
-1. GET – Retrieve data
-2. POST – Create data
-3. PUT – Update data
-4. DELETE – Delete data
-5. - Project Overview
-6- Tools Used (Postman, GitHub)
-7- - Test Results
-8- Screenshots
-9- Learning Outcomes
+- **GET:** Retrieve data
+- **POST:** Create data
+- **PUT:** Update data
+- **DELETE:** Remove data
 
-## Project Objective
-To understand HTTP methods and practise sending API requests and checking server responses.
+## Test Results
+- GET Request: 200 OK
+- POST Request: Successfully tested
+- PUT Request: Successfully tested
+- DELETE Request: Successfully tested
 
-## Results
-Successfully practised all four HTTP methods.
+## Project Structure
+- `Postman_API_Practice.json` – Postman collection
+- `README.md` – Project documentation
+
+## Learning Outcomes
+- Understanding REST APIs
+- Practicing HTTP methods
+- Sending API requests
+- Checking response status codes
+- Documenting API test results
