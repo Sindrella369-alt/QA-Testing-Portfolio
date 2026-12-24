@@ -2,7 +2,6 @@
 
 ## Project Overview
 This project demonstrates API testing using Postman and JSONPlaceholder.
-
 ## Tools Used
 - Postman
 - GitHub
