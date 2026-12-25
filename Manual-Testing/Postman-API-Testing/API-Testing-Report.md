@@ -16,4 +16,4 @@ https://jsonplaceholder.typicode.com
 | API_04 | PUT | /posts/1 | 200 OK | 200 OK | PASS |
 
 ## Conclusion
-Successfully practiced GET, POST and PUT API requests using Postman.
+Successfully practiced GET, POST and PUT ,DELETE API requests using Postman.
